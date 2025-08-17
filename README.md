@@ -1,4 +1,5 @@
 # Model Context Protocol and Fireproof Demo: JSON Document Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/fireproof-storage/mcp-database-server)](https://archestra.ai/mcp-catalog/fireproof-storage__mcp-database-server)
 
 This is a simple example of how to use a [Fireproof](https://fireproof.storage/) database in a [Model Context Protocol](https://github.com/modelcontextprotocol) server (used for plugging code and data into A.I. systems such as [Claude Desktop](https://claude.ai/download)).
 
